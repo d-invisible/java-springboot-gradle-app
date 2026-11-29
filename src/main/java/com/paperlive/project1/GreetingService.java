@@ -7,9 +7,9 @@ public class GreetingService {
     public String greeting(String name) {
         String cleanName = name == null ? "" : name.trim();
         if (cleanName.isEmpty()) {
-            cleanName = "Spring Boot learner";
+            cleanName = "Spring Boot developer";
         }
-        return "Hello, " + cleanName + "! Project 1 is running.";
+        return "Hello, " + cleanName + "! Project  is running. Rolling update SUCCESSFUL";
     }
 }
 
