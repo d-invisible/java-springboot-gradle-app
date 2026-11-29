@@ -18,7 +18,7 @@ class GreetingServiceTest {
     @Test
     void usesADefaultForABlankName() {
         assertEquals(
-                "Hello, Spring Boot developer! Project  is running. Rolling update SUCCESSFUL",
+                "Hello, Spring Boot developer! Project is running. Rolling update SUCCESSFUL",
                 greetingService.greeting("  ")
         );
     }
