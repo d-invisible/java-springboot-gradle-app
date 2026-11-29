@@ -28,7 +28,7 @@ metadata:
     app: dini-64-app
 spec:
   selector:
-    app: dini-64-deploy-lbl
+    app:  dini-64-app
 
   type: NodePort
   ports:
