@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: dini-64-container
-        image: dini64/my-app:latest
+        image: IMAGE_REFERENCE
         ports:
         - containerPort: 8080
 ---
