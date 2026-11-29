@@ -1,6 +1,7 @@
 .gradle/
 .gradle-user-home/
 build/
+bin/
 out/
 .idea/
 .vscode/

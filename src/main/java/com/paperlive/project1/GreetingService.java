@@ -9,7 +9,7 @@ public class GreetingService {
         if (cleanName.isEmpty()) {
             cleanName = "Spring Boot developer";
         }
-        return "Hello, " + cleanName + "! Project  is running. Rolling update SUCCESSFUL";
+        return "Hello, " + cleanName + "! Project is running. Rolling update SUCCESSFUL";
     }
 }
 

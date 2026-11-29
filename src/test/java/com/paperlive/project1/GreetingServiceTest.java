@@ -10,7 +10,7 @@ class GreetingServiceTest {
     @Test
     void greetsAProvidedName() {
         assertEquals(
-                "Hello, Maya! Project 1 is running.",
+                "Hello, Maya! Project is running. Rolling update SUCCESSFUL",
                 greetingService.greeting("Maya")
         );
     }
