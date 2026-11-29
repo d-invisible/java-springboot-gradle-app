@@ -20,9 +20,25 @@ Run:
 java -jar build/libs/project-1.jar
 ```
 
-## Jenkins Docker and Kubernetes deployment
+## Jenkins pipelines
 
-The Jenkinsfile builds and tests the app on `jenkins-agent-node-label`, then
+The original root `Jenkinsfile` is preserved for existing VM deployment jobs.
+Both pipelines are also available in the `jenkins/` folder:
+
+| Pipeline | Jenkins Script Path | Deployment |
+| --- | --- | --- |
+| Original | `jenkins/Jenkinsfile.vm` | JAR to the target VM, with approval |
+| Kubernetes | `jenkins/Jenkinsfile.kubernetes` | Docker image to Kubernetes |
+
+Set the Jenkins job's **Pipeline script from SCM > Script Path** to the desired
+file. Existing jobs using the root `Jenkinsfile` keep their original behavior.
+For a job checking out the parent `jenkins` repository, prepend
+`practice/practice-4/code/` to these script paths. The Kubernetes pipeline checks
+out the application repository for its build and image tag.
+
+### Docker and Kubernetes deployment
+
+`jenkins/Jenkinsfile.kubernetes` builds and tests the app on `jenkins-agent-node-label`, then
 publishes the same Docker image under two tags: the full checked-out Git commit
 SHA and `latest`. Kubernetes deploys the SHA tag; nobody needs to enter it manually.
 Treat published SHA tags as immutable: do not overwrite them with different images.
